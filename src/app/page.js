@@ -8,9 +8,9 @@ export default function Page() {
 
   // --- ЛОГІКА СЛАЙДЕРА ADVANTAGES ---
   const [advImages, setAdvImages] = useState([
-    "1-1.PNG", 
-    "2-1.PNG", 
-    "3-1.PNG"
+    "1-1.png", 
+    "2-1.png", 
+    "3-1.png"
   ]);
 
   const handleNext = () => {
@@ -54,7 +54,7 @@ export default function Page() {
         <a href="#home" className={styles.logoMobile} style={{textDecoration: 'none'}}>IVORY</a>
         <button className={styles.burgerMenuBtn} onClick={() => setOpenMenu(!openMenu)}>
           <img 
-            src={openMenu ? "/IMG_3528.PNG" : "/IMG_3529.PNG"} 
+            src={openMenu ? "/img_3528.png" : "/img_3529.png"} 
             alt={openMenu ? "Close Menu" : "Open Menu"} 
             className={styles.burgerIconImg}
           />
@@ -67,31 +67,31 @@ export default function Page() {
           <a href="#home" className={`${styles.mobileMenuItem} ${styles.activeMenuItem}`} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>01</p>
             <h1 className={styles.menuItemTitle}>HOME</h1>
-            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#about" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>02</p>
             <h1 className={styles.menuItemTitle}>ABOUT US</h1>
-            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#advantages" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>03</p>
             <h1 className={styles.menuItemTitle}>ADVANTAGES</h1>
-            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#apartments" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>04</p>
             <h1 className={styles.menuItemTitle}>APARTMENTS</h1>
-            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#contacts" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>05</p>
             <h1 className={styles.menuItemTitle}>CONTACTS</h1>
-            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
         </div>
       )}
@@ -104,9 +104,9 @@ export default function Page() {
           {/* HERO SECTION (DESKTOP) */}
           <div className={styles.heroDesktop}>
               <div className={styles.heroImagesWrapper}>
-                  <img src="/1-3.PNG" alt="floor1" className={styles.heroImgItem13} />
-                  <img src="/3-3.PNG" alt="floor1" className={styles.heroImgItem33} />
-                  <img src="/2-3.PNG" alt="floor1" className={styles.heroImgItem23} />
+                  <img src="/1-3.png" alt="floor1" className={styles.heroImgItem13} />
+                  <img src="/3-3.png" alt="floor1" className={styles.heroImgItem33} />
+                  <img src="/2-3.png" alt="floor1" className={styles.heroImgItem23} />
               </div>
               <div className={styles.heroBlock}>
               <div className={styles.heroTextBlock}>
@@ -127,9 +127,9 @@ export default function Page() {
           {/* HERO SECTION (MOBILE) */}
           <div className={styles.heroMobile}>
             <div className={styles.heroMobileImages}>
-              <img src="/1-3.PNG" alt="floor1" className={styles.heroMobileImg} />
-              <img src="/2-3.PNG" alt="floor1" className={styles.heroMobileImg} />
-              <img src="/3-3.PNG" alt="floor1" className={styles.heroMobileImg} />
+              <img src="/1-3.png" alt="floor1" className={styles.heroMobileImg} />
+              <img src="/2-3.png" alt="floor1" className={styles.heroMobileImg} />
+              <img src="/3-3.png" alt="floor1" className={styles.heroMobileImg} />
             </div>
             <h1 className={styles.heroMobileTitle}>RESI-<br />DENCE</h1>
             <p className={styles.heroMobileDesc}>
@@ -156,18 +156,18 @@ export default function Page() {
             </div>
             
             <div className={styles.aboutLeftGrid}>
-              <img src="1-2.PNG" className={styles.aboutImg} />
+              <img src="1-2.png" className={styles.aboutImg} />
               <div className={styles.statBlock}>
                 <span className={styles.statNumber10}>10+</span>
                 <span className={styles.statLabelY}>YEARS ON THE MARKET</span>
               </div>
-              <img src="2-2.PNG" className={styles.aboutImg} />
-              <img src="3-2.PNG" className={styles.aboutImg} />
+              <img src="2-2.png" className={styles.aboutImg} />
+              <img src="3-2.png" className={styles.aboutImg} />
             </div>
 
             <div className={styles.aboutRightGrid}>
-              <img src="4-2.PNG" className={styles.aboutImg} />
-              <img src="5.PNG" className={styles.aboutImg} />
+              <img src="4-2.png" className={styles.aboutImg} />
+              <img src="5.png" className={styles.aboutImg} />
               <div className={styles.statBlock}>
                 <span className={styles.statNumber50}>50+</span>
                 <span className={styles.statLabelP}>PEOPLE IN THE TEAM</span>
@@ -192,15 +192,15 @@ export default function Page() {
             </div>
 
             <div className={styles.aboutMobileIntro}>
-              <img src="1-2.PNG" className={styles.aboutMobileImg} />
+              <img src="1-2.png" className={styles.aboutMobileImg} />
               <div className={styles.aboutMobileTextTop}>
                 <p>EVERY PROJECT<br />BEGINS WITH AN IN-DEPTH<br />ANALYSIS OF THE LOCATION, ITS<br />RHYTHM, LIGHT, AND CONTEXT.<br />THIS ALLOWS US TO DESIGN<br />RESIDENCES THAT FEEL<br />NATURAL, BALANCED, AND<br />AUTHENTIC TO<br />THEIR SURROUNDINGS.</p>
               </div>
             </div>
 
             <div className={styles.aboutMobileImagesRow}>
-              <img src="4-2.PNG" className={styles.aboutMobileImg} />
-              <img src="5.PNG" className={styles.aboutMobileImg} />
+              <img src="4-2.png" className={styles.aboutMobileImg} />
+              <img src="5.png" className={styles.aboutMobileImg} />
             </div>
 
             <div className={styles.aboutMobileStatsBlock}>
@@ -210,11 +210,11 @@ export default function Page() {
                 <span className={styles.statMobileNumber50}>50+</span>
                 <span className={styles.statMobileLabelP}>PEOPLE IN<br />THE TEAM</span>
               </div>
-              <img src="2-2.PNG" className={styles.aboutMobileImg} />
+              <img src="2-2.png" className={styles.aboutMobileImg} />
             </div>
 
             <div className={styles.aboutMobileConclusion}>
-              <img src="3-2.PNG" className={styles.aboutMobileImg} />
+              <img src="3-2.png" className={styles.aboutMobileImg} />
               <p className={styles.aboutMobileTextBottom}>WE BELIEVE GOOD<br />ARCHITECTURE SHOULD FEEL<br />INTUITIVE AND COMFORTABLE<br />FROM DAY ONE. THAT'S WHY<br />WE AVOID PASSING TRENDS<br />TO CREATE CALM, ELEGANT<br />SPACES THAT BLEND<br />NATURALLY INTO THE CITY AND<br />STAND THE TEST OF TIME.</p>
             </div>
 
@@ -331,10 +331,10 @@ export default function Page() {
         <section id="apartments">
           {/* PROJECTS SECTION (DESKTOP) */}
           <div className={styles.projectsDesktop}>
-            <img src="1.PNG" className={styles.projectsImgLeft} />
+            <img src="1.png" className={styles.projectsImgLeft} />
             <div className={styles.projectsLeftCol}>
               <p className={styles.projectsDescText}>EXPLORE THE ARCHITECTURE,<br />REDEFINING AESTHETICS.<br />RESIDENCES ELEGANT AND UNMATCHED<br />WITH OF YOUR LIVING.</p>
-              <img src="2.PNG" className={styles.projectsImgInner} />
+              <img src="2.png" className={styles.projectsImgInner} />
             </div>
             
             <div className={styles.projectsCenterCol}>
@@ -342,7 +342,7 @@ export default function Page() {
               <p className={styles.projectsLightText}>SEE HOW LIGHT, SPACE, AND<br />THOUGHTFUL DESIGN COME TOGETHER<br />TO SHAPE EVERYDAY COMFORT.</p>
             </div>
             
-            <img src="3.PNG" className={styles.projectsImgCenter} />
+            <img src="3.png" className={styles.projectsImgCenter} />
             
             <div className={styles.projectsRightCol}>
               <p className={styles.projectsYearRow}>
@@ -351,13 +351,13 @@ export default function Page() {
               </p>
               <p className={styles.projectsVerticalLabel}>PROJECTS</p>
             </div>
-            <img src="4.PNG" className={styles.projectsImgRight} />
+            <img src="4.png" className={styles.projectsImgRight} />
           </div>
 
           {/* PROJECTS SECTION (MOBILE) */}
           <div className={styles.projectsMobile}>
             <div className={styles.projectsMobileBlockOne}>
-              <img src="1.PNG" className={styles.projectsMobileImg} />
+              <img src="1.png" className={styles.projectsMobileImg} />
               <div className={styles.projectsMobileTitleBox}>
                 <p className={styles.projectsMobileHeading}>EXPLORE<br />OUR<br />PROJECTS</p>
               </div>
@@ -367,16 +367,16 @@ export default function Page() {
               <div className={styles.projectsMobileTextBox}>
                 <p className={styles.projectsMobileTextContent}>EXPLORE<br />THE ARCHITECTURE, INTE-<br />RIORS, AND DETAILS DESIGNED<br />FOR A QUIET, BALANCED WAY<br />OF YOUR LIVING.</p>
               </div>
-              <img src="2.PNG" className={styles.projectsMobileImg} />
+              <img src="2.png" className={styles.projectsMobileImg} />
             </div>
             
             <div className={styles.projectsMobileBlockThree}>
-              <img src="3.PNG" className={styles.projectsMobileImg} />
+              <img src="3.png" className={styles.projectsMobileImg} />
               <p className={styles.projectsMobileTextContent}>SEE HOW LIGHT, SPACE,<br />AND THOUGHTFUL DESIGN<br />COME TOGETHER TO SHAPE<br />EVERYDAY COMFORT.</p>
             </div>
             
             <div className={styles.projectsMobileBlockFour}>
-              <img src="4.PNG" className={styles.projectsMobileImg} />
+              <img src="4.png" className={styles.projectsMobileImg} />
               <p className={styles.projectsMobileTextContent}>CAREFULLY CHOSEN<br />MATERIALS AND PROPORTIONS<br />ENSURE SPACES THAT FEEL<br />BALANCED, FUNCTIONAL,<br />AND TIMELESS.</p>
             </div>
           </div>
@@ -483,7 +483,7 @@ export default function Page() {
             <div className={styles.detailsRightVisual}>
               <p className={styles.detailsDescTop}>DESIGNED AROUND COMFORT,<br />LIGHT AND BALANCE</p>
               <p className={styles.detailsDescBottom}>COMFORT</p>
-              <img src="photo.PNG" className={styles.detailsBuildingImg} />
+              <img src="photo.png" className={styles.detailsBuildingImg} />
             </div>
           </div>
 
@@ -513,7 +513,7 @@ export default function Page() {
                   Light, And Balance
                 </p>
               </div>
-              <img src="photo.PNG" className={styles.detailsMobileBuildingImg} alt="Building details" />
+              <img src="photo.png" className={styles.detailsMobileBuildingImg} alt="Building details" />
             </div>
           </div>
         </section>
