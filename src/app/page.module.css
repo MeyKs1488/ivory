@@ -1,0 +1,2224 @@
+.pageContainer {
+  background-color: var(--backround);
+}
+
+/* ================= HEADER & NAV ================= */
+.headerDesktop {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding-left: 2vw;
+  padding-right: 2vw;
+  background-color: var(--backround);
+  margin-bottom: 5vw;
+}
+
+.navLeft {
+  display: flex;
+  gap: 3vw;
+  justify-content: flex-start;
+}
+
+.navRight {
+  display: flex;
+  gap: 3vw;
+  justify-content: flex-end;
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--subtitle);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  transition: opacity 0.3s ease;
+}
+
+.navLink:hover {
+  opacity: 0.5;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.1em;
+  color: var(--title-color);
+}
+
+/* ================= HERO SECTION ================= */
+.heroDesktop {
+  background-color: var(--backround);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100;
+  position: relative;
+}
+
+.heroImagesWrapper {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: auto;
+}
+
+.heroImgItem13 {
+  position: absolute;
+  left: 1.5vw;
+  width: 22.65vw;
+  object-fit: cover;
+  top: -1.6vw;
+  z-index: 5;
+}
+
+.heroImgItem33 {
+  position: absolute;
+  width: 6.61vw;
+  left: 59.4vw;
+  object-fit: cover;
+  top: 28.7vw;
+  z-index: 5;
+}
+
+.heroImgItem23 {
+  position: absolute;
+  width: 10.6vw;
+  left: 87.8vw;
+  object-fit: cover;
+  top: -2vw;
+}
+
+.heroBlock {
+  display: flex;
+  flex-direction: row;
+}
+
+.heroTextBlock {
+  display: flex;
+  position: absolute;
+  width: 24.16vw;
+  height: 4.375vw;
+  left: 26.3vw;
+  top: 14vw;
+}
+
+.heroDescription {
+  font-family: var(--font);
+  font-weight: 400;
+  font-size: 1.1vw;
+  line-height: 0.8;
+  color: var(--subtitle);
+}
+
+.heroBtnWrapper {
+  position: absolute;
+  left: 83.1vw;
+  display: flex;
+  flex-direction: row;
+  top: 15.75vw;
+}
+
+.bookNowText {
+  font-weight: 700;
+  font-family: var(--font);
+  color: var(--title-color);
+  font-size: 1.5vw;
+  line-height: 0.8;
+}
+
+.heroTitle {
+  font-family: var(--font);
+  color: var(--title-color);
+  font-weight: 500;
+  font-size: 17.55vw;
+  display: flex;
+  justify-content: center;
+  top: 17.1vw;
+  position: absolute;
+  line-height: 1;
+  z-index: 1;
+}
+
+/* ================= ABOUT SECTION ================= */
+.aboutDesktop {
+  background-color: var(--backround);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+  margin-top: 36.3vw; 
+}
+
+.aboutHeader {
+  display: grid;
+  grid-template-columns: 24.7vw 24.7vw auto; 
+  padding-left: 1.56vw;
+  padding-bottom: 2vw; 
+}
+
+.sectionNumber {
+  font-family: var(--font);
+  font-weight: 500;
+  color: var(--title-color);
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-family: var(--font);
+  font-weight: 500;
+  color: var(--title-color);
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.aboutTopText {
+  line-height: 1.2;
+  font-family: var(--font);
+  font-weight: 400;
+  color: var(--subtitle);
+  font-size: 1.1vw;
+  margin: 0;
+  padding-right: 2vw;
+}
+
+.aboutLeftGrid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-bottom: 1vw; 
+  align-items: flex-end; 
+}
+
+.aboutRightGrid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: flex-end;
+}
+
+.aboutImg {
+  width: 23.6vw;
+  height: auto;
+}
+
+.statBlock {
+  display: flex;
+  justify-content: flex-start;
+  align-items: baseline; 
+  width: 23.6vw;
+  height: 23.6vw;
+  padding-top: 17.5vw; 
+  padding-left: 1.5vw;
+  box-sizing: border-box;
+}
+
+.statNumber10, .statNumber50 {
+  font-family: var(--font);
+  color: var(--title-color);
+  font-size: 5.41vw;
+  font-weight: 600;
+  line-height: 0.75;
+  letter-spacing: -0.1vw;
+}
+
+.statLabelY, .statLabelP {
+  font-family: var(--font);
+  color: var(--subtitle);
+  font-weight: 400;
+  font-size: 1.1vw;
+  margin-left: 0.5vw;
+}
+
+.aboutBottomText {
+  width: 23.6vw;
+  height: 23.6vw; 
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between; 
+  box-sizing: border-box;
+}
+
+.aboutBottomText p {
+  line-height: 1.2;
+  font-family: var(--font);
+  font-weight: 400;
+  color: var(--subtitle);
+  font-size: 1.1vw;
+  margin: 0;
+  text-align: right; 
+}
+
+.aboutBtnWrapper {
+  display: flex;
+  justify-content: flex-end; 
+  width: 100%;
+}
+
+.bookNowLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw; 
+  text-decoration: none; 
+}
+
+.arrowIcon {
+  display: block;
+  width: 3vw; /* Задаємо ширину самої лінії */
+  height: 2px; /* Товщина лінії */
+  background-color: var(--title-color, #050505);
+  border: none;
+  margin: 0;
+  position: relative;
+  overflow: visible; /* Дозволяє показати наконечник за межами лінії */
+}
+
+/* Створюємо наконечник стрілочки (кутик) */
+.arrowIcon::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 1vw;
+  height: 1vw;
+  border-top: 2px solid var(--title-color);
+  border-right: 2px solid var(--title-color);
+  transform: translateY(-50%) rotate(45deg); /* Центруємо та обертаємо під кутом 45 градусів */
+}
+
+/* ================= ADVANTAGES SECTION (DESKTOP) ================= */
+
+.advDesktop {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--backround);
+  position: relative;
+  margin-top: 4vw;
+}
+
+.advHeader {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  width: 100%;
+  background-color: #050505; 
+  padding: 4vw 2vw; 
+  box-sizing: border-box;
+  border-top: 2px solid #5C8EB3; 
+  position: relative; 
+}
+
+.advTitles {
+  display: flex;
+  align-items: center;
+}
+
+.advLabel {
+  font-family: var(--font);
+  color: #888888;
+  font-size: 0.8vw;
+  text-transform: uppercase;
+  font-weight: 400;
+  line-height: 1.1;
+  max-width: 6vw; 
+}
+
+.advTitle {
+  font-family: var(--font);
+  color: #FFFFFF;
+  font-size: 2vw;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: -0.05vw;
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.advPaginationBox {
+  display: flex;
+}
+
+.advPagination {
+  font-family: var(--font);
+  color: #FFFFFF;
+  font-size: 4.5vw;
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.2vw;
+}
+
+.advPaginationCurrent {
+  color: #888888;
+}
+
+/* --- СЛАЙДЕР --- */
+.advGallery {
+  position: relative;
+  width: 100%;
+  height: 42vw; 
+  background-color: #050505; 
+  overflow: hidden; 
+}
+
+.advImgItem {
+  position: absolute;
+  object-fit: cover;
+  transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.pos0 {
+  top: 0;
+  left: 2vw; 
+  width: 45vw; 
+  height: 100%;
+  z-index: 2;
+}
+
+.pos1 {
+  top: 0;
+  left: 49vw; 
+  width: 23vw; 
+  height: 48%; 
+  z-index: 1;
+}
+
+.pos2 {
+  top: 0;
+  left: 74vw; 
+  width: 24vw; 
+  height: 100%;
+  z-index: 1;
+}
+
+.advControls {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  background-color: #050505; 
+  padding-left: 55vw; 
+  padding-top: 2vw;
+  padding-bottom: 4vw; 
+  gap: 3vw;
+  box-sizing: border-box;
+}
+
+.sliderBtnPrev,
+.sliderBtnNext {
+  background: transparent;
+  border: none;
+  color: #ffffff; 
+  font-size: 2vw;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+}
+
+.sliderBtnPrev:hover,
+.sliderBtnNext:hover {
+  opacity: 0.5;
+}
+
+/* --- БЛОК ДЕТАЛЕЙ ПІД СЛАЙДЕРОМ --- */
+.advDetailsBlock {
+  background-color: #050505; /* Чорний фон як на макеті */
+  width: 100%;
+  padding: 4vw 2vw; 
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8vw; /* Відстань між верхнім абзацом і нижніми колонками */
+}
+
+.advDetailsTop {
+  display: grid;
+  grid-template-columns: 20vw auto; 
+  align-items: flex-start; 
+}
+
+.advYear {
+  font-family: var(--font);
+  color: #FFFFFF;
+  font-size: 1.1vw;
+  margin: 0;
+}
+
+.advMainText {
+  font-family: var(--font);
+  color: #FFFFFF;
+  font-size: 2.8vw;
+  line-height: 1.1;
+  text-transform: uppercase;
+  text-align: right; 
+  margin: 0;
+  letter-spacing: -0.05vw;
+}
+
+.textGray {
+  color: #555555; /* Сірий колір для виділених слів */
+}
+
+.advFooterInfo {
+  display: grid;
+  grid-template-columns: 30% 30% auto; 
+  align-items: flex-end; 
+}
+
+.advSubtextLeft,
+.advSubtextCenter {
+  font-family: var(--font);
+  color: #FFFFFF;
+  font-size: 0.9vw;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.advBtnWrapper {
+  display: flex;
+  justify-content: flex-end; 
+}
+
+.viewAptsBtn {
+  background-color: transparent;
+  border: 1px solid #FFFFFF; 
+  color: #FFFFFF;
+  font-family: var(--font);
+  font-size: 0.9vw;
+  padding: 1vw 3vw;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  transition: all 0.3s ease;
+}
+
+.viewAptsBtn:hover {
+  background-color: #FFFFFF;
+  color: #050505; 
+}
+
+.btnDot {
+  font-size: 1.2vw;
+}
+
+/* ================= PROJECTS SECTION (DESKTOP) ================= */
+
+/* Головний контейнер: Сітка з 3 колонок */
+.projectsDesktop {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 рівні колонки */
+  gap: 1.5vw; /* Акуратні відступи між фотографіями */
+  padding: 4vw 2vw; /* Відступи по краях екрана */
+  background-color: var(--backround);
+  margin-top: 4vw;
+}
+
+/* Загальні стилі для 3-х великих фотографій (по краях) */
+.projectsImgLeft,
+.projectsImgCenter,
+.projectsImgRight {
+  width: 34.2vw;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* --- РЯДОК 1, КОЛОНКА 2 (Текст + Внутрішнє фото) --- */
+.projectsLeftCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Розштовхує текст вгору, фото вниз */
+  height: 100%; /* Розтягується на всю висоту 40vw */
+}
+
+.projectsDescText {
+  font-family: var(--font);
+  font-size: 1vw;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+  max-width: 90%; /* Трохи звужуємо, як на макеті */
+}
+
+.projectsImgInner {
+  width: 21.16vw; 
+  object-fit: cover;
+}
+
+
+/* --- РЯДОК 1, КОЛОНКА 3 (Заголовок "EXPLORE OUR" + Текст) --- */
+.projectsCenterCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Заголовок вгору, текст вниз */
+  height: 100%;
+}
+
+.projectsExploreHeading {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  font-weight: 600;
+  line-height: 0.9;
+  text-transform: uppercase;
+  text-align: right; /* Вирівнюємо по правому краю екрана */
+  margin: 0;
+  letter-spacing: -0.1vw;
+  color: var(--title-color, #050505);
+}
+
+.projectsLightText {
+  font-family: var(--font);
+  font-size: 1vw;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: left; /* Цей текст зліва, хоча заголовок справа */
+  color: var(--title-color, #050505);
+  margin: 0;
+  max-width: 80%; /* Звужуємо для гарного переносу рядків */
+}
+
+
+/* --- РЯДОК 2, КОЛОНКА 2 ("IVORY 2026" + "PROJECTS") --- */
+.projectsRightCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Розштовхує верхній рядок і нижній заголовок */
+  height: 100%;
+}
+
+.projectsYearRow {
+  display: flex;
+  justify-content: space-between; /* Розкидає Назву зліва, а Рік справа */
+  align-items: flex-start;
+  margin: 0;
+}
+
+.projectsProjectName,
+.projectsYearLabel {
+  font-family: var(--font);
+  font-size: 1vw;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+}
+
+.projectsVerticalLabel {
+  font-family: var(--font);
+  font-size: 4vw;
+  font-weight: 600;
+  line-height: 0.8;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: -0.15vw;
+  color: var(--title-color, #050505);
+}
+
+/* ================= TYPOGRAPHY SECTION ================= */
+.typoSection {
+  width: 100%;
+  padding: 0 2vw;
+  box-sizing: border-box;
+  background-color: var(--backround, #F8F6F2);
+  overflow: hidden;
+}
+
+.massiveHeadingText {
+  font-family: var(--font);
+  font-size: 16.5vw; /* Гігантський розмір, залежний від ширини екрана */
+  font-weight: 500;
+  line-height: 0.8; /* Робить рядки дуже щільними */
+  text-transform: uppercase;
+  text-align: right; /* Вирівнювання по правому краю */
+  color: var(--title-color, #050505);
+  margin: 0;
+  letter-spacing: -0.04em; /* Легке стиснення відстані між буквами */
+}
+
+/* ================= CONTACT FORM (DESKTOP) ================= */
+.contactDesktop {
+  display: flex;
+  justify-content: space-between; /* Розкидає посилання вліво, форму вправо */
+  align-items: flex-end; /* Притискає лівий блок донизу, щоб він був на рівні з кнопкою */
+  width: 100%;
+  padding: 6vw 2vw 8vw 2vw;
+  background-color: var(--backround, #F8F6F2);
+  box-sizing: border-box;
+}
+
+/* --- Ліва колонка (Посилання) --- */
+.contactLinksCol {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  gap: 1.5vw;
+}
+
+.contactLinkItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.processLink, 
+.brochureLink {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  color: var(--title-color, #050505);
+  text-decoration: none;
+  text-transform: uppercase;
+  margin-bottom: 0.4vw;
+  transition: opacity 0.3s ease;
+}
+
+.processLink:hover, 
+.brochureLink:hover {
+  opacity: 0.5;
+}
+
+/* Тонка лінія під посиланнями */
+.contactDivider {
+  width: 100%;
+  height: 1px;
+  background-color: #cccccc;
+  border: none;
+  margin: 0;
+}
+
+/* --- Права колонка (Сама форма) --- */
+.contactForm {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5vw;
+}
+
+/* Сітка для інпутів (2 колонки) */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3vw;
+}
+
+.formColLeft, 
+.formColRight {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Стилі для Labels (Текст над інпутом) */
+.inputLabel {
+  font-family: var(--font);
+  font-size: 1.1vw;
+  font-weight: 500;
+  color: var(--title-color, #050505);
+  margin: 0 0 0.5vw 0;
+}
+
+/* Стилі для самих полів вводу (Інпути-лінії) */
+.inputField, 
+.inputFieldComment {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #e0e0e0; /* Тонка сіра лінія знизу */
+  padding: 0 0 0.5vw 0;
+  font-family: var(--font);
+  font-size: 1vw;
+  color: var(--title-color, #050505);
+  outline: none;
+  transition: border-bottom-color 0.3s ease;
+}
+
+.inputField {
+  margin-bottom: 2vw; /* Відступ до наступного лейблу в колонці */
+}
+
+/* Колір placeholder (тексту підказки) */
+.inputField::placeholder, 
+.inputFieldComment::placeholder {
+  color: #b0b0b0;
+  font-weight: 400;
+}
+
+/* Підсвічування лінії при кліку на інпут */
+.inputField:focus, 
+.inputFieldComment:focus {
+  border-bottom-color: #050505;
+}
+
+.formCommentRow {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* --- Кнопка Submit --- */
+.submitBtnWrapper {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 1vw;
+}
+
+.submitBtn {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.3s ease;
+}
+
+.submitBtn:hover {
+  opacity: 0.6;
+}
+
+/* Довга лінія перед текстом кнопки (імітація стрілочки) */
+.btnDivider {
+  display: block;
+  width: 3vw; /* Задаємо ширину самої лінії */
+  height: 2px; /* Товщина лінії */
+  background-color: var(--title-color, #050505);
+  border: none;
+  margin: 0;
+  position: relative;
+  overflow: visible; /* Дозволяє показати наконечник за межами лінії */
+}
+
+/* Створюємо наконечник стрілочки (кутик) */
+.btnDivider::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 1vw;
+  height: 1vw;
+  border-top: 2px solid var(--title-color);
+  border-right: 2px solid var(--title-color);
+  transform: translateY(-50%) rotate(45deg); /* Центруємо та обертаємо під кутом 45 градусів */
+}
+
+.btnText {
+  font-family: var(--font);
+  font-size: 1.5vw;
+  font-weight: 700;
+  color: var(--title-color, #050505);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* ================= DETAILS SECTION (DESKTOP) ================= */
+
+.detailsDesktop {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 6vw 2vw; /* Відступи зверху/знизу та по краях */
+  background-color: var(--backround, #F8F6F2);
+  box-sizing: border-box;
+}
+
+/* --- ВЕРХНІЙ РЯДОК (Текстовий) --- */
+.detailsLeftInfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* Ті самі 3 рівні колонки */
+  width: 100%;
+}
+
+/* Загальні стилі для великих заголовків */
+.detailsMainTitle, 
+.detailsSecondaryTitle {
+  font-family: var(--font);
+  font-size: 2.6vw;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+  letter-spacing: -0.05vw;
+}
+
+/* Загальні стилі для маленького тексту */
+.detailsSubText {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+}
+
+/* МАГІЯ СІТКИ: Розставляємо 4 елементи в 3 колонки на один рядок */
+.detailsMainTitle {
+  grid-column: 1;
+  grid-row: 1; /* Усі елементи примусово ставимо в 1-й рядок */
+}
+
+.detailsSubText:nth-of-type(1) { /* Слово "IVORY" */
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center; /* Центруємо в середній колонці */
+}
+
+.detailsSecondaryTitle { /* "BUILD AROUND..." */
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.detailsSubText:nth-of-type(2) { /* Слово "RESIDENCE" */
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end; /* Притискаємо до правого краю 3-ї колонки */
+}
+
+
+/* --- НИЖНІЙ РЯДОК (Текст + Фото) --- */
+.detailsRightVisual {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* Ті самі 3 колонки, що й зверху */
+  width: 100%;
+  margin-top: 4vw; /* Відступ між заголовками та фотографією */
+}
+
+.detailsDescTop {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+  align-self: flex-end; /* Притискає текст до самого низу колонки (на рівень з низом фото) */
+  padding-bottom: 0.5vw;
+}
+
+.detailsDescBottom {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+  align-self: center;   /* Вертикально по центру */
+  justify-self: center; /* Горизонтально по центру середньої колонки */
+}
+
+.detailsBuildingImg {
+  width: 33.8vw;
+  object-fit: cover;
+  display: block;
+}
+
+/* ================= FOOTER (DESKTOP) ================= */
+
+.footerDesktop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #050505; /* Чорний фон */
+  color: #FFFFFF; /* Загальний колір тексту - білий */
+  padding-top: 6vw;
+  position: relative;
+  overflow: hidden; /* Щоб гігантський текст не створював горизонтальний скрол */
+}
+
+/* МАГІЯ: Водяний знак "IVORY" на задньому фоні */
+.footerDesktop::before {
+  content: "IVORY";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font);
+  font-size: 32vw;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.02); /* Дуже прозорий білий колір */
+  z-index: 0;
+  pointer-events: none; /* Щоб він не перешкоджав клікам на посилання */
+}
+
+/* Піднімаємо весь контент над водяним знаком */
+.footerTopBanner, 
+.footerContactsCol, 
+.footerInfoCol, 
+.footerLogoCol {
+  z-index: 1;
+  position: relative;
+}
+
+/* --- ВЕРХНІЙ БАНЕР --- */
+.footerTopBanner {
+  margin-bottom: 5vw;
+}
+
+.footerTagline {
+  font-family: var(--font);
+  font-size: 1.1vw;
+  text-transform: uppercase;
+  letter-spacing: 0.05vw;
+  margin: 0;
+  font-weight: 500;
+  color: white;
+} 
+
+/* --- РЯДОК КОНТАКТІВ (Пошта - Телефон - Телеграм) --- */
+.footerContactsCol {
+  display: flex;
+  justify-content: space-around; /* Розкидає 3 елементи по краях і в центр */
+  align-items: center;
+  width: 40%; /* Задаємо ширину, щоб були відступи від країв екрана */
+  margin-bottom: 5vw;
+}
+
+.footerContactLabel {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  color: #888888; /* Сірий колір, як на макеті */
+  margin: 0;
+  flex: 1; /* Робить блоки однакової ширини */
+}
+
+/* Лівий текст (Пошта) притискаємо вліво, правий (Телеграм) - вправо */
+.footerContactLabel:first-child { text-align: left; }
+.footerContactLabel:last-child { text-align: right; }
+
+.footerContactDetails {
+  font-family: var(--font);
+  font-size: 2.2vw;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.2;
+  margin: 0;
+  flex: 2; /* Центральний блок більший */
+}
+
+
+/* --- РЯДОК ІНФОРМАЦІЇ (Копірайт - Адреса - Політика) --- */
+.footerInfoCol {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 80%;
+  margin-bottom: 6vw;
+}
+
+.footerCopyright, 
+.footerAddress, 
+.footerLegalLinks {
+  font-family: var(--font);
+  font-size: 0.9vw;
+  line-height: 1.4;
+  margin: 0;
+  flex: 1; /* Однакова ширина для ідеального центрування адреси */
+}
+
+.footerCopyright {
+  text-align: left;
+  color: #FFFFFF;
+}
+
+.footerAddress {
+  text-align: center;
+  color: var(--subtitle); /* Адреса на макеті сіріша */
+}
+
+.footerAddress > span {
+  color: #ffffff;
+}
+
+.footerLegalLinks {
+  text-align: right;
+  color: #FFFFFF;
+}
+
+
+/* --- НИЖНЯ ЧАСТИНА (Гігантське Лого) --- */
+.footerLogoCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.footerCreditsInfo {
+  font-family: var(--font);
+  font-size: 0.8vw;
+  text-transform: uppercase;
+  color: #fffefe;
+  margin-bottom: 1vw;
+  margin-top: 0;
+}
+
+.footerMassiveLogo {
+  font-family: var(--font);
+  font-size: 28.5vw; /* Гігантський розмір */
+  font-weight: 500;
+  color: var(--backround, #F8F6F2); /* Колір, як у фону попередніх секцій */
+  line-height: 0.72; /* Важливо: обрізає порожній простір знизу шрифту */
+  margin: 0;
+  letter-spacing: -0.04em; /* Трохи звужуємо букви */
+  text-align: center;
+}
+
+/* ================= HEADER (MOBILE) ================= */
+
+.headerMobile {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* Ідеальне центрування */
+  align-items: center;
+  width: 100%;
+  padding: 5vw 4vw;
+  margin-top: 2vw;
+  background-color: var(--backround);
+  box-sizing: border-box;
+  
+  /* Хедер завжди має бути поверх меню */
+  position: relative;
+  z-index: 1001; 
+}
+
+.logoMobile {
+  grid-column: 2; /* Примусово в центральну колонку */
+  font-family: var(--font);
+  font-size: 8vw;
+  font-weight: 700;
+  color: var(--title-color);
+  letter-spacing: -9%;
+  text-align: center;
+}
+
+.burgerMenuBtn {
+  grid-column: 3; /* У праву колонку */
+  justify-self: end; /* Притискаємо до правого краю */
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.burgerIconImg {
+  width: 9vw; /* Розмір іконки бургера або хрестика */
+  height: auto;
+  object-fit: contain;
+}
+
+/* ================= MOBILE MENU OVERLAY ================= */
+
+.mobileMenuOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh; /* На весь екран */
+  background-color: var(--backround, #F8F6F2);
+  z-index: 1000; /* Під хедером, але над усім іншим сайтом */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Центруємо всі пункти по вертикалі */
+  padding: 0 8vw;
+  box-sizing: border-box;
+}
+
+/* Рядок меню */
+.mobileMenuItem {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* Розкидає елементи по краях і центрує заголовок */
+  align-items: center;
+  padding: 5vw 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15); /* Тонка сіра лінія */
+  cursor: pointer;
+}
+
+/* Верхня лінія тільки для першого елемента, як на макеті */
+.mobileMenuItem:first-child {
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.menuItemNumber {
+  font-family: var(--font);
+  font-size: 3vw;
+  font-weight: 600;
+  color: var(--title-color, #050505);
+  margin: 0;
+  justify-self: start; /* Притискаємо вліво */
+}
+
+.menuItemTitle {
+  font-family: var(--font);
+  font-size: 8.5vw;
+  font-weight: 500;
+  color: var(--title-color);
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+.menuItemImg {
+  width: 5vw;
+  height: auto;
+  object-fit: contain;
+  justify-self: end; /* Притискаємо стрілочку вправо */
+}
+
+/* --- Стан "Активний" (Для першого пункту HOME) --- */
+.activeMenuItem .menuItemTitle,
+.activeMenuItem .menuItemNumber {
+  color: var(--subtitle); /* Робить текст сірим */
+}
+
+.activeMenuItem .menuItemImg {
+  opacity: 0.5; /* Робить стрілочку напівпрозорою */
+}
+
+/* ================= HERO SECTION (MOBILE) ================= */
+
+.heroMobile {
+  position: relative;
+  width: 100%;
+  /* min-height: 100vh; */
+  background-color: var(--backround);
+  padding: 0 1vw; /* Відступи тільки по боках */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* --- КОЛАЖ ІЗ ФОТОГРАФІЙ --- */
+.heroMobileImages {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  /* height: 100%; */
+  pointer-events: none;
+}
+
+.heroMobileImg {
+  position: absolute;
+  object-fit: cover;
+}
+
+/* 1. Ліве велике фото */
+.heroMobileImg:nth-child(1) {
+  top: 19.5vw;
+  left: 3.2vw;
+  width: 39.4vw;
+  z-index: 5;
+}
+
+/* 2. Праве верхнє маленьке фото */
+.heroMobileImg:nth-child(2) {
+  top: 15vw;
+  right: 4vw;
+  width: 19.7vw;
+}
+
+/* 3. Нижнє маленьке фото (під буквою N) */
+.heroMobileImg:nth-child(3) {
+  top: 98vw; /* Опускаємо фотографію вниз під текст */
+  left: 48vw;
+  width: 12.5vw;
+}
+
+/* --- ГІГАНТСЬКИЙ ЗАГОЛОВОК --- */
+.heroMobileTitle {
+  font-family: var(--font);
+  font-size: 30.4vw; /* Збільшили шрифт, щоб він був на всю ширину екрана */
+  font-weight: 500;
+  line-height: 0.8; /* Дуже щільна відстань між рядками, як на фото */
+  color: var(--title-color, #050505);
+  margin: 0;
+  margin-top: 55vw; /* Відштовхуємо вниз, щоб текст наїхав на ліве фото */
+  letter-spacing: -0.05em; 
+  z-index: 2; 
+}
+
+/* --- ОПИС (Маленький текст) --- */
+.heroMobileDesc {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  line-height: 1.2;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--subtitle);
+  width: 77.3vw; 
+  text-align: left; /* ВИПРАВЛЕНО: Тепер текст вирівняний по лівому краю */
+  margin: 10vw 0 0 3vw; /* Відступ від гігантського заголовка */
+  z-index: 2;
+}
+
+
+/* --- КНОПКА BOOK NOW --- */
+.mobileBookNowLink {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Притискаємо кнопку до правого краю */
+  gap: 4vw;
+  margin-top: auto; /* Автоматично штовхає кнопку в самий низ екрана */
+  padding-bottom: 8vw;
+  padding-top: 15vw;
+  text-decoration: none;
+  width: 100%;
+  z-index: 2;
+}
+
+.arrowMobileIcon {
+  display: block;
+  width: 18vw; /* Задаємо ширину самої лінії */
+  height: 2px; /* Товщина лінії */
+  background-color: var(--title-color, #050505);
+  border: none;
+  margin: 0;
+  position: relative;
+  overflow: visible; /* Дозволяє показати наконечник за межами лінії */
+}
+
+/* Створюємо наконечник стрілочки (кутик) */
+.arrowMobileIcon::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 3vw;
+  height: 3vw;
+  border-top: 2px solid var(--title-color);
+  border-right: 2px solid var(--title-color);
+  transform: translateY(-50%) rotate(45deg); /* Центруємо та обертаємо під кутом 45 градусів */
+}
+
+.bookNowMobileText {
+  font-family: var(--font);
+  color: var(--title-color);
+  font-weight: 700;
+  font-size: 9vw;
+  line-height: 0.6;
+  letter-spacing: -8%;
+  margin-right: 3vw;
+}
+
+
+/* ================= ABOUT SECTION (MOBILE) ================= */
+
+/* Головний контейнер секції */
+.aboutMobile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* padding: 10vw 4vw; */
+  box-sizing: border-box;
+  gap: 2.4vw; /* Відстань між рядками, щоб вона дорівнювала відстані між картинками */
+  background-color: var(--backround, #F8F6F2);
+}
+
+/* --- ВЕРХНІЙ РЯДОК (Заголовок) --- */
+.aboutMobileHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline; /* Вирівнюємо по нижній лінії тексту */
+  margin-left: 3vw;
+  margin-right: 3vw;
+  margin-bottom: 2vw;
+}
+
+.sectionTitleMobile,
+.sectionNumberMobile {
+  font-family: var(--font);
+  color: var(--title-color, #050505);
+  font-weight: 700;
+  font-size: 9vw;
+  margin: 0;
+  letter-spacing: -9%; /* Звужуємо букви, як на макеті */
+}
+
+/* --- ЗАГАЛЬНА СІТКА ДЛЯ КОЛОНОК --- */
+/* Застосовуємо єдину сітку для всіх рядків, де є 2 елементи */
+.aboutMobileIntro,
+.aboutMobileImagesRow,
+.aboutMobileStatsBlock,
+.aboutMobileConclusion {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 рівні колонки */
+  padding:2vw;
+  gap: 2vw;
+  width: 100%;
+}
+
+/* Стиль для всіх картинок у цій секції */
+.aboutMobileImg {
+  width: 100%; /* Розтягуємо на всю ширину своєї колонки */
+  aspect-ratio: 1 / 1; /* Робимо всі картинки ідеальними квадратами */
+  object-fit: cover;
+  display: block;
+}
+
+/* --- РЯДОК 2 (Перше фото + Текст справа) --- */
+.aboutMobileTextTop {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Притискаємо текст до верху */
+}
+
+.aboutMobileTextTop p {
+  font-family: var(--font);
+  color: var(--subtitle);
+  font-weight: 400;
+  font-size: 3vw;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: -9%;
+}
+
+/* --- РЯДОК 4 (Блок статистики зліва + Фото справа) --- */
+/* Магія CSS Grid: розставляємо 4 текстові теги (span) у 2 колонки */
+.mobileStatsGrid {
+  display: grid;
+  grid-template-columns: auto 1fr; /* Цифри займають мінімум місця, текст - решту */
+  grid-template-rows: 1fr 1fr; /* 2 рядки: для 10+ і для 50+ */
+  height: 100%;
+}
+
+/* Налаштовуємо великі цифри */
+.statMobileNumber10, 
+.statMobileNumber50 {
+  font-family: var(--font);
+  color: var(--title-color, #050505);
+  font-weight: 700;
+  font-size: 9vw; /* Збільшено для відповідності макету */
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+}
+
+.statMobileNumber10 {
+  grid-row: 1;
+  grid-column: 1;
+  padding-top: 2vw;
+}
+
+.statMobileNumber50 {
+  grid-row: 2;
+  grid-column: 1;
+  align-self: flex-end; /* Притискаємо 50+ до низу */
+  padding-bottom: 2vw;
+}
+
+/* Налаштовуємо підписи до цифр */
+.statMobileLabelY {
+  font-family: var(--font);
+  color: var(--subtitle);
+  font-weight: 400;
+  font-size: 3.46vw;
+  line-height: 1;
+  text-transform: uppercase;
+  text-align: right;
+  padding-left: 2vw;
+  padding-top: 2vw;
+}
+
+.statMobileLabelP {
+  font-family: var(--font);
+  color: var(--subtitle);
+  font-weight: 400;
+  font-size: 3.46vw;
+  line-height: 1;
+  text-transform: uppercase;
+  text-align: right;
+  padding-left: 2vw;
+  padding-bottom: 2vw;
+}
+
+.statMobileLabelY {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+.statMobileLabelP {
+  grid-row: 2;
+  grid-column: 2;
+  align-self: flex-end; /* Притискаємо текст до низу */
+}
+
+/* --- РЯДОК 5 (Фото зліва + Висновок справа) --- */
+/* .aboutMobileConclusion { */
+  /* Тут вже працює загальний grid 1fr 1fr */
+/* } */
+
+.aboutMobileTextBottom {
+  font-family: var(--font);
+  color: var(--subtitle);
+  font-weight: 400;
+  font-size: 3vw;
+  line-height: 1.1;
+  text-transform: uppercase;
+  text-align: right; /* Вирівнюємо текст по правому краю екрана */
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Притискаємо абзац до низу, щоб він був на рівні з низом фото */
+  height: 100%;
+  letter-spacing: -9%;
+}
+
+/* --- РЯДОК 6 (Кнопка BOOK NOW) --- */
+.aboutMobileBtnBox {
+  display: flex;
+  justify-content: flex-end; /* Притискаємо кнопку вправо */
+  /* margin-top: 4vw; */
+}
+
+.mobileBookNowLink {
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  text-decoration: none;
+}
+
+.aboutMobileBookNowText {
+  font-family: var(--font);
+  color: var(--title-color, #050505);
+  font-weight: 700;
+  font-size: 9vw; /* Збільшено для відповідності макету */
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  margin-right: 3vw;
+}
+
+.aboutMobileArrowIcon {
+  display: block;
+  width: 18vw; /* Задаємо ширину самої лінії */
+  height: 2px; /* Товщина лінії */
+  background-color: var(--title-color, #050505);
+  border: none;
+  margin: 0;
+  position: relative;
+  overflow: visible; /* Дозволяє показати наконечник за межами лінії */
+}
+
+/* Створюємо наконечник стрілочки (кутик) */
+.aboutMobileArrowIcon::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 3vw;
+  height: 3vw;
+  border-top: 2px solid var(--title-color);
+  border-right: 2px solid var(--title-color);
+  transform: translateY(-50%) rotate(45deg); /* Центруємо та обертаємо під кутом 45 градусів */
+}
+
+
+/* ================= ADVANTAGES SECTION (MOBILE) ================= */
+
+.advMobile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: #050505; /* Чорний колір фону */
+  color: #FFFFFF;
+  padding: 12vw 4vw; /* Відступи зверху/знизу та по боках */
+  box-sizing: border-box;
+}
+
+/* --- ВЕРХНІЙ ЗАГОЛОВОК --- */
+.advMobileIntro {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8vw; /* Відступ до галереї */
+}
+
+.advMobileHeading {
+  font-family: var(--font);
+  font-size: 8.5vw;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+
+.advPaginationMobile {
+  font-family: var(--font);
+  font-size: 6vw;
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.advPaginationCurrent {
+  color: #555555; /* Темно-сірий колір для "001/" */
+}
+
+/* --- СЛАЙДЕР (ГАЛЕРЕЯ) --- */
+.advMobileGallery {
+  position: relative;
+  width: 100%;
+  height: 70vw; /* Оптимальна висота для пропорцій */
+  overflow: hidden; 
+  margin-bottom: 6vw; /* Відступ до кнопок */
+}
+
+.advMobileImgItem {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Ідеальні пропорції та проміжки для картинок */
+.posMob0 {
+  left: 12%; 
+  width: 76%; /* Центральна картинка стала ширшою */
+  z-index: 2;
+}
+
+.posMob1 {
+  left: 91%; /* 12% (початок) + 76% (ширина) + 3% (проміжок) = 91% */
+  width: 25%;
+  z-index: 1;
+}
+
+.posMob2 {
+  right: 91%; /* Використовуємо right для ідеального віддзеркалення */
+  left: auto;
+  width: 25%;
+  z-index: 1;
+}
+
+/* --- КНОПКИ УПРАВЛІННЯ (Стрілочки) --- */
+.advMobileControls {
+  display: flex;
+  justify-content: center;
+  gap: 3vw;
+  margin-bottom: 10vw; /* Відступ до головного тексту */
+}
+
+.sliderBtnPrevMob,
+.sliderBtnNextMob {
+  width: 10vw;
+  height: 10vw;
+  background-color: #FFFFFF; 
+  color: #050505; 
+  border: none;
+  font-size: 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* --- ГОЛОВНИЙ ТЕКСТ ПО ЦЕНТРУ --- */
+.advMobileDescBlock {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.advMobileMainText {
+  font-family: var(--font);
+  font-size: 7.2vw; 
+  font-weight: 500;
+  line-height: 0.95; /* Дуже щільний міжрядковий інтервал */
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  margin: 0;
+  width: 90%; /* Звужуємо блок, щоб текст був збитішим (як на макеті) */
+}
+
+.textGray {
+  color: #555555;
+}
+
+/* --- ФУТЕР БЛОКУ --- */
+.advMobileFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 6vw;
+  margin-top: 12vw; /* Відступ від великого тексту */
+}
+
+.advMobileSubInfoTop,
+.advMobileSubInfoBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; 
+}
+
+.advMobileSubtext {
+  font-family: var(--font);
+  font-size: 2.8vw;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.advMobileYear {
+  font-family: var(--font);
+  font-size: 2.8vw;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+/* Кнопка VIEW APARTMENTS */
+.viewAptsBtnMobile {
+  background-color: transparent;
+  border: 1px solid #FFFFFF; 
+  color: #FFFFFF;
+  font-family: var(--font);
+  font-size: 2.5vw;
+  padding: 2.5vw 4vw;
+  display: flex;
+  align-items: center;
+  gap: 1.5vw;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btnDot {
+  font-size: 2.5vw;
+}
+
+/* ================= PROJECTS SECTION (MOBILE) ================= */
+
+/* Головний контейнер секції */
+.projectsMobile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 12vw; /* Великі вертикальні відступи між 4-ма блоками */
+  padding: 12vw 4vw; /* Відступи зверху/знизу та по краях екрана */
+  background-color: var(--backround, #F8F6F2);
+  box-sizing: border-box;
+}
+
+/* Спільна сітка для всіх 4-х блоків (2 рівні колонки) */
+.projectsMobileBlockOne,
+.projectsMobileBlockTwo,
+.projectsMobileBlockThree,
+.projectsMobileBlockFour {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4vw; /* Відстань між фото і текстом по горизонталі */
+  width: 100%;
+}
+
+/* Вертикальне вирівнювання: Блок 1 (текст зверху) */
+.projectsMobileBlockOne {
+  align-items: flex-start;
+}
+
+/* Вертикальне вирівнювання: Блоки 2, 3, 4 (текст знизу) */
+.projectsMobileBlockTwo,
+.projectsMobileBlockThree,
+.projectsMobileBlockFour {
+  align-items: flex-end;
+}
+
+/* 
+  ВИПРАВЛЕННЯ ДЛЯ БЛОКУ 4: 
+  У HTML картинка йде першою, але на дизайні вона має бути справа.
+  Переставляємо елементи місцями за допомогою Grid.
+*/
+.projectsMobileBlockFour .projectsMobileImg {
+  grid-column: 2; /* Відправляємо фото в другу (праву) колонку */
+  grid-row: 1;
+}
+
+.projectsMobileBlockFour .projectsMobileTextContent {
+  grid-column: 1; /* Відправляємо текст у першу (ліву) колонку */
+  grid-row: 1;
+}
+
+/* Спільний стиль для всіх картинок */
+.projectsMobileImg {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Ідеальні квадрати */
+  object-fit: cover;
+  display: block;
+}
+
+/* Великий заголовок (EXPLORE OUR PROJECTS) */
+.projectsMobileHeading {
+  font-family: var(--font);
+  font-size: 8.5vw;
+  font-weight: 700;
+  line-height: 0.8; /* Дуже щільні рядки */
+  text-transform: uppercase;
+  color: var(--title-color);
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+
+/* Маленькі абзаци */
+.projectsMobileTextContent {
+  font-family: var(--font);
+  font-size: 3.3vw;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--subtitle); /* Темний колір тексту, як на макеті */
+  margin: 0;
+  letter-spacing: -9%;
+  text-align: left; /* Вирівнювання по лівому краю */
+}
+
+
+/* ================= CONTACT FORM (MOBILE) ================= */
+
+.contactMobile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 8vw 6vw; /* Відступи зверху/знизу та по краях екрана */
+  background-color: var(--backround, #F8F6F2);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* --- ГІГАНТСЬКИЙ ЗАГОЛОВОК --- */
+.contactMobileTitleBox {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 12vw; /* Відступ до форми */
+}
+
+.contactMobileHeading {
+  font-family: var(--font);
+  font-size: 32vw; /* Гігантський розмір шрифту, щоб текст торкався країв */
+  font-weight: 500;
+  line-height: 0.78; /* Дуже щільний міжрядковий інтервал */
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  margin: 0;
+  text-align: center;
+  letter-spacing: -0.05em; /* Звужуємо букви для ефекту монолітного блоку */
+}
+
+/* --- ФОРМА ТА ІНПУТИ --- */
+.contactMobileForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.inputLabelMobile {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  font-weight: 600;
+  color: var(--title-color, #050505);
+  margin: 0 0 1vw 0; /* Відступ від лейбла до лінії інпута */
+}
+
+.inputFieldMobile {
+  width: 100%; /* ВИПРАВЛЕНО: Було 80%, тепер 100%. Лінії будуть на всю ширину */
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #d0d0d0; /* Тонка світло-сіра лінія знизу */
+  padding: 0 0 2vw 0;
+  font-family: var(--font);
+  font-size: 4vw;
+  color: var(--title-color, #050505);
+  outline: none;
+  margin-bottom: 7vw; /* Відступ до наступного поля */
+  transition: border-bottom-color 0.3s ease;
+}
+
+.inputFieldMobile::placeholder {
+  color: #b0b0b0; /* Світло-сірий колір підказки, як на макеті */
+  font-weight: 400;
+}
+
+.inputFieldMobile:focus {
+  border-bottom-color: #050505; /* Підсвічування лінії при кліку */
+}
+
+/* --- КНОПКА SUBMIT --- */
+.submitBtnMobile {
+  display: flex;
+  align-items: center;
+  gap: 3vw; /* Відстань між стрілочкою та текстом */
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin-top: 4vw;
+  cursor: pointer;
+}
+
+/* Трюк: перетворюємо <hr> на стрілочку за допомогою CSS */
+.btnDividerMobile {
+  display: block;
+  width: 15vw; /* Довжина стрілочки */
+  height: 2px; /* Товщина лінії */
+  background-color: var(--title-color, #050505);
+  border: none;
+  margin: 0;
+  position: relative;
+  overflow: visible; /* Дозволяє показати псевдоелемент за межами hr */
+}
+
+/* Створюємо наконечник стрілочки */
+.btnDividerMobile::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 2.5vw;
+  height: 2.5vw;
+  border-top: 2px solid var(--title-color, #050505);
+  border-right: 2px solid var(--title-color, #050505);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.btnTextMobile {
+  font-family: var(--font);
+  font-size: 8vw;
+  font-weight: 700;
+  color: var(--title-color, #050505);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+}
+
+/* ================= DETAILS SECTION (MOBILE) ================= */
+
+.detailsMobile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10vw 4vw; /* Відступи по краях екрана */
+  background-color: var(--backround, #F8F6F2);
+  box-sizing: border-box;
+}
+
+/* --- ПОСИЛАННЯ ЗІ СТРІЛОЧКАМИ --- */
+.detailsMobileLinksCol {
+  display: flex;
+  flex-direction: column;
+  gap: 8vw; /* Відстань між посиланнями */
+  width: 75%; /* Займають 75% ширини */
+  margin-left: 8vw; /* Відступ зліва для імітації макета */
+  margin-bottom: 16vw; /* Великий відступ до нижнього блоку з фото */
+}
+
+.detailsMobileLinkItem {
+  display: flex;
+  flex-direction: column;
+  gap: 1vw; /* Відстань між текстом та лінією */
+}
+
+.mobileLinkText {
+  font-family: var(--font);
+  font-size: 3.6vw;
+  font-weight: 500;
+  color: var(--subtitle); /* Світло-сірий колір тексту */
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: -9%m;
+}
+
+/* Сіра лінія */
+.mobileLinkLine {
+  width: 80%;
+  height: 1px;
+  background-color: var(--subtitle);
+  position: relative;
+}
+
+/* Створюємо наконечник стрілочки за допомогою CSS */
+.mobileLinkLine::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 1.8vw;
+  height: 1.8vw;
+  border-top: 1px solid var(--subtitle);
+  border-right: 1px solid var(--subtitle);
+  transform: translateY(-50%) rotate(45deg); /* Обертаємо квадрат, щоб зробити кут стрілки */
+}
+
+/* --- ГОЛОВНИЙ КОНТЕНТ (Текст + Фото) --- */
+.detailsMobileContent {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr; /* Ліва колонка з текстом трохи ширша за фотографію */
+  gap: 3vw;
+  width: 100%;
+}
+
+.detailsMobileTextCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Розштовхує чорний текст вгору, а сірий - вниз */
+}
+
+/* Чорний заголовок */
+.detailsMobileMainTitle {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  font-weight: 500;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--title-color, #050505);
+  text-align: right; /* ВАЖЛИВО: Вирівнювання по правому краю */
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+
+.bulletPoint {
+  font-size: 4.2vw; /* Коригуємо розмір крапки */
+  vertical-align: middle;
+  margin: 0 0.5vw;
+}
+
+/* Сірий опис знизу */
+.detailsMobileDesc {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  line-height: 1.2;
+  color: var(--subtitle);
+  text-align: left; /* ВАЖЛИВО: Вирівнювання по лівому краю */
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+
+/* Фотографія будівлі */
+.detailsMobileBuildingImg {
+  width: 100%;
+  aspect-ratio: 4 / 5; /* Вертикальний прямокутник */
+  object-fit: cover;
+  display: block;
+}
+
+
+/* ================= FOOTER (MOBILE) ================= */
+
+.footerMobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: var(--title-color); /* Чорний фон згідно вашого правила */
+  padding-top: 15vw;
+  position: relative;
+  overflow: hidden; 
+  box-sizing: border-box;
+}
+
+/* --- ВЕРХНІЙ БАНЕР --- */
+.footerMobileBanner {
+  margin-bottom: 8vw;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.footerMobileTagline {
+  font-family: var(--font);
+  font-size: 3.5vw;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-align: center;
+  color: #FFFFFF; /* Білий текст на чорному фоні */
+}
+
+/* --- СОЦМЕРЕЖІ (Відцентровані) --- */
+.footerMobileSocials {
+  display: flex;
+  justify-content: space-around;
+  width: 100%; /* Зменшили ширину, щоб елементи не прилипали до країв */
+  margin-bottom: 8vw;
+}
+
+.footerMobileSocialLink {
+  font-family: var(--font);
+  font-size: 3.2vw;
+  color: var(--subtitle); /* Сірий колір згідно вашого правила */
+  margin: 0;
+}
+
+/* --- ГОЛОВНІ КОНТАКТИ --- */
+.footerMobileMainContacts {
+  margin-bottom: 12vw;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.footerMobilePhoneEmail {
+  font-family: var(--font);
+  font-size: 8.5vw;
+  font-weight: 500;
+  line-height: 1.4; 
+  margin: 0;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+/* --- ЮРИДИЧНА ІНФОРМАЦІЯ --- */
+.footerMobileLegal {
+  display: flex;
+  justify-content: space-around;
+  width: 100%; /* Оптимальна ширина для красивого центрування */
+  margin-bottom: 10vw;
+}
+
+.footerMobileCopyright,
+.footerMobilePolicyLinks {
+  font-family: var(--font);
+  font-size: 3.2vw;
+  line-height: 1.6;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.footerMobileCopyright {
+  text-align: left;
+}
+
+.footerMobilePolicyLinks {
+  text-align: right;
+}
+
+/* --- АДРЕСА --- */
+.footerMobileAddressBox {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15vw;
+  width: 100%;
+}
+
+.footerMobileAddress {
+  font-family: var(--font);
+  font-size: 3.2vw;
+  line-height: 1.5;
+  color: var(--subtitle); /* Сірий колір для тексту адреси */
+  margin: 0;
+  text-align: center;
+}
+
+/* МАГІЯ: Фарбуємо тільки перший рядок ("Address:") у білий колір */
+.footerMobileAddress::first-line {
+  color: #FFFFFF;
+}
+
+/* --- ЛОГОТИП ТА ВОДЯНИЙ ЗНАК --- */
+.footerMobileLogoBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+/* Тіньовий (водяний) знак "IVORY" на фоні */
+.footerMobileLogoBox::before {
+  content: "IVORY";
+  position: absolute;
+  bottom: -8vw;
+  left: 50%;
+  /* top: 1vw; */
+  transform: translateX(-50%);
+  font-family: var(--font);
+  font-size: 31vw; 
+  font-weight: 600;
+  color: var(--subtitle); /* Сірий колір */
+  opacity: 0.1; /* Робимо його ледь помітним */
+  z-index: 1;
+  pointer-events: none;
+  letter-spacing: -0.04em;
+}
+
+.footerMobileCreditsInfo {
+  font-family: var(--font);
+  font-size: 3vw;
+  text-transform: uppercase;
+  margin: -5vw 0 6vw 0;
+  z-index: 2; 
+  position: relative;
+  color: #FFFFFF;
+}
+
+.footerMobileMassiveLogo {
+  font-family: var(--font);
+  font-size: 31vw; 
+  font-weight: 500;
+  color: #FFFFFF;
+  line-height: 0.72; 
+  margin: 0;
+  letter-spacing: -0.04em;
+  text-align: center;
+  z-index: 2; 
+  position: relative;
+  top: 7vw;
+}
+
+
+
+
+.headerMobile,
+.heroMobile,
+.aboutMobile,
+.advMobile,
+.projectsMobile,
+.contactMobile,
+.detailsMobile,
+.footerMobile {
+  display: none;
+}
+
+
+/* =====================================================
+   МОБІЛЬНА ВЕРСІЯ (Екрани 768px і менше)
+===================================================== */
+@media (max-width: 768px) {
+  
+  /* 1. Ховаємо всі десктопні блоки */
+  .headerDesktop,
+  .heroDesktop,
+  .aboutDesktop,
+  .advDesktop,
+  .projectsDesktop,
+  .contactDesktop,
+  .typoSection,
+  .detailsDesktop,
+  .footerDesktop {
+    display: none;
+  }
+
+  /* 2. Вмикаємо всі мобільні блоки */
+  .heroMobile,
+  .aboutMobile,
+  .advMobile,
+  .projectsMobile,
+  .contactMobile,
+  .detailsMobile,
+  .footerMobile {
+    display: block; /* Вмикаємо як звичайні блоки */
+  }
+
+  /* 3. Окреме правило для мобільного хедера, щоб лого і бургер стояли поруч */
+  .headerMobile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px; /* Додай відступи, які потрібні по макету */
+    background-color: var(--bg-ivory, #F7F5F0);
+  }
+}
