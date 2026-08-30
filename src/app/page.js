@@ -54,7 +54,7 @@ export default function Page() {
         <a href="#home" className={styles.logoMobile} style={{textDecoration: 'none'}}>IVORY</a>
         <button className={styles.burgerMenuBtn} onClick={() => setOpenMenu(!openMenu)}>
           <img 
-            src={openMenu ? "/img_3528.png" : "/img_3529.png"} 
+            src={openMenu ? "/IMG_3528.PNG" : "/IMG_3529.PNG"} 
             alt={openMenu ? "Close Menu" : "Open Menu"} 
             className={styles.burgerIconImg}
           />
@@ -67,31 +67,31 @@ export default function Page() {
           <a href="#home" className={`${styles.mobileMenuItem} ${styles.activeMenuItem}`} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>01</p>
             <h1 className={styles.menuItemTitle}>HOME</h1>
-            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#about" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>02</p>
             <h1 className={styles.menuItemTitle}>ABOUT US</h1>
-            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#advantages" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>03</p>
             <h1 className={styles.menuItemTitle}>ADVANTAGES</h1>
-            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#apartments" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>04</p>
             <h1 className={styles.menuItemTitle}>APARTMENTS</h1>
-            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
 
           <a href="#contacts" className={styles.mobileMenuItem} onClick={() => setOpenMenu(false)} style={{textDecoration: 'none'}}>
             <p className={styles.menuItemNumber}>05</p>
             <h1 className={styles.menuItemTitle}>CONTACTS</h1>
-            <img src="/img_3527.png" alt="Arrow Right" className={styles.menuItemImg} />
+            <img src="/IMG_3527.PNG" alt="Arrow Right" className={styles.menuItemImg} />
           </a>
         </div>
       )}
